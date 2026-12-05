@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><rect width="600" height="760" fill="#e8dfd1"/><rect y="530" width="600" height="230" fill="#c5a88c"/><ellipse cx="310" cy="565" rx="115" ry="28" fill="#9d806a"/><path d="M240 360 Q215 500 255 550 H365 Q405 500 380 360Z" fill="#bd765b"/><path d="M310 365 Q260 245 175 210 M310 365 Q315 210 390 150 M310 365 Q390 275 470 270 M310 365 Q250 300 245 145" stroke="#536d50" stroke-width="13" fill="none" stroke-linecap="round"/><ellipse cx="185" cy="205" rx="32" ry="85" transform="rotate(-40 185 205)" fill="#788d68"/><ellipse cx="390" cy="150" rx="34" ry="95" transform="rotate(25 390 150)" fill="#6d865e"/><ellipse cx="470" cy="270" rx="28" ry="76" transform="rotate(65 470 270)" fill="#8a9a70"/><ellipse cx="245" cy="145" rx="28" ry="72" transform="rotate(-10 245 145)" fill="#91a17a"/><text x="40" y="90" fill="#65584a" font-family="Georgia" font-size="28">THE LITTLE THINGS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><rect width="600" height="760" fill="#222e3a"/><circle cx="455" cy="145" r="70" fill="#e2b68d" opacity=".8"/><path d="M0 360 H130 V760 H0 M150 260 H280 V760 H150 M305 330 H440 V760 H305 M465 220 H600 V760 H465" fill="#354653"/><g fill="#e9b779"><path d="M40 410h18v40H40zM85 500h18v35H85zM180 315h18v45h-18zM230 430h18v38h-18zM340 390h18v40h-18zM390 500h18v32h-18zM500 275h18v44h-18zM550 390h18v42h-18z"/></g><path d="M0 660 Q160 620 300 670 T600 650 V760 H0" fill="#1a252e"/><path d="M0 700 L600 675" stroke="#d77a5b" stroke-width="5" opacity=".6"/><text x="38" y="90" fill="#f1e6d5" font-family="Georgia" font-size="30">AFTER HOURS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#e6bfa0"/><stop offset=".55" stop-color="#f1d9b9"/><stop offset="1" stop-color="#8b9b82"/></linearGradient></defs><rect width="600" height="760" fill="url(#g)"/><circle cx="420" cy="190" r="75" fill="#fff0ce" opacity=".85"/><path d="M0 490 Q150 330 300 470 T600 430 V760 H0" fill="#778b76"/><path d="M0 570 Q170 430 330 560 T600 520 V760 H0" fill="#536f62"/><path d="M0 650 Q180 570 340 635 T600 610 V760 H0" fill="#354f49"/><text x="42" y="80" fill="#fffaf0" font-family="Georgia" font-size="27" letter-spacing="5">STILLNESS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><rect width="600" height="760" fill="#e6d8c5"/><rect x="60" y="80" width="480" height="390" rx="8" fill="#b8c2b3"/><rect x="90" y="110" width="420" height="330" fill="#e7e3d7"/><path d="M300 110 V440 M90 275 H510" stroke="#b8c2b3" stroke-width="12"/><rect y="520" width="600" height="240" fill="#b78e70"/><rect x="105" y="450" width="390" height="130" rx="22" fill="#a66e59"/><rect x="145" y="410" width="310" height="120" rx="25" fill="#d6b59a"/><rect x="230" y="390" width="145" height="140" rx="12" fill="#647768"/><path d="M260 390 Q200 280 250 235 M305 390 Q350 265 405 245" stroke="#647768" stroke-width="13" fill="none"/><text x="40" y="700" fill="#fff4e6" font-family="Georgia" font-size="28">SLOW LIVING</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#b8c8c3"/><stop offset="1" stop-color="#f0d1a6"/></linearGradient></defs><rect width="600" height="760" fill="url(#s)"/><path d="M0 410 L150 250 265 420 390 220 600 430 V760 H0" fill="#788d7e"/><path d="M0 500 Q140 420 260 510 T600 460 V760 H0" fill="#526d5d"/><path d="M250 760 Q280 620 225 550 Q200 500 285 460 Q350 425 340 390 L440 390 Q410 475 335 535 Q290 585 350 760" fill="#d4c2a3"/><path d="M300 760 Q310 650 270 565" stroke="#fff1d7" stroke-width="7" stroke-dasharray="22 20" fill="none"/><text x="40" y="80" fill="#344b42" font-family="Georgia" font-size="30">TAKE THE LONG WAY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760"><rect width="600" height="760" fill="#e9e1d4"/><circle cx="185" cy="240" r="155" fill="#d77a5b"/><circle cx="390" cy="390" r="180" fill="#d7b77e"/><path d="M0 550 Q160 380 300 570 T600 510 V760 H0" fill="#6d8171"/><rect x="265" y="90" width="210" height="150" rx="75" fill="#e7ad91" transform="rotate(18 370 165)"/><text x="42" y="690" fill="#383b32" font-family="Georgia" font-size="29">FORM / COLOR / FEELING</text></svg>
+
+[
+  {
+    "title": "Quiet mornings",
+    "category": "Places",
+    "description": "Soft morning light over a quiet landscape",
+    "src": "images/quiet-mornings.svg",
+    "filename": "quiet-mornings.svg",
+    "tags": [
+      "morning",
+      "landscape",
+      "calm"
+    ]
+  },
+  {
+    "title": "Color study",
+    "category": "Art & Design",
+    "description": "Abstract warm color composition",
+    "src": "images/color-study.svg",
+    "filename": "color-study.svg",
+    "tags": [
+      "abstract",
+      "colors",
+      "design"
+    ]
+  },
+  {
+    "title": "Open road",
+    "category": "Travel",
+    "description": "A winding road through the hills",
+    "src": "images/open-road.svg",
+    "filename": "open-road.svg",
+    "tags": [
+      "road",
+      "travel",
+      "hills"
+    ]
+  },
+  {
+    "title": "Little details",
+    "category": "Everyday",
+    "description": "A minimal still life with a plant",
+    "src": "images/little-details.svg",
+    "filename": "little-details.svg",
+    "tags": [
+      "plant",
+      "still life",
+      "home"
+    ]
+  },
+  {
+    "title": "After hours",
+    "category": "Photography",
+    "description": "Night city lights and reflections",
+    "src": "images/after-hours.svg",
+    "filename": "after-hours.svg",
+    "tags": [
+      "city",
+      "night",
+      "lights"
+    ]
+  },
+  {
+    "title": "Slow living",
+    "category": "Everyday",
+    "description": "A peaceful cozy reading corner",
+    "src": "images/slow-living.svg",
+    "filename": "slow-living.svg",
+    "tags": [
+      "books",
+      "cozy",
+      "home"
+    ]
+  }
+]
+# My Image Space — GitHub Pages gallery
+
+A responsive, Pinterest-inspired personal image gallery. It includes search, category filters, sorting, a full-screen image viewer, downloads, and a local upload-preview panel.
+
+## Files
+
+- `index.html` — page structure
+- `style.css` — responsive Pinterest-style masonry layout
+- `script.js` — search, filters, lightbox, downloads, and local upload previews
+- `gallery.json` — the image list and metadata
+- `images/` — sample SVG images; add your own images here
+
+## Publish with GitHub Pages
+
+1. Sign in to [GitHub](https://github.com/) and create a new **public** repository, for example `my-image-space`.
+2. Download and unzip this project on your computer.
+3. Open the new repository and choose **Add file → Upload files**.
+4. Upload the contents of this project folder (upload `index.html`, `style.css`, `script.js`, `gallery.json`, and the `images` folder — not the outer project folder).
+5. Commit the files to the `main` branch.
+6. In the repository, open **Settings → Pages**.
+7. Under **Build and deployment**, choose **Deploy from a branch**.
+8. Select branch **main** and folder **/(root)**, then click **Save**.
+9. Wait a few minutes. GitHub will show your published URL, usually `https://YOUR-USERNAME.github.io/my-image-space/`.
+
+If your repository is named `YOUR-USERNAME.github.io`, the site URL is instead `https://YOUR-USERNAME.github.io/`.
+
+## Add images permanently
+
+GitHub Pages is static hosting. The website cannot securely write new files into your GitHub repository by itself. The **Add images** panel lets you preview selected files in your current browser session, but those previews are temporary and are not published to visitors.
+
+To publish images permanently:
+
+1. Open your GitHub repository.
+2. Open the `images` folder and choose **Add file → Upload files**.
+3. Upload your image files (use simple names such as `coastline.jpg`; avoid spaces where possible).
+4. Open `gallery.json` and choose the pencil/edit button.
+5. Add an object inside the outer array, separated from the previous object by a comma. Example:
+
+```json
+{
+  "title": "Coastline",
+  "category": "Travel",
+  "description": "A view of the coast at sunset",
+  "src": "images/coastline.jpg",
+  "filename": "coastline.jpg",
+  "tags": ["ocean", "sunset", "travel"]
+}
+```
+
+6. Commit the changes. Your gallery updates after GitHub Pages redeploys.
+
+Keep `src` as a path relative to the repository root, such as `images/coastline.jpg`. The category creates a filter automatically. Tags, title, category, and description are searchable.
+
+## Run it locally
+
+Because the page loads `gallery.json` using `fetch`, open it through a local web server rather than double-clicking `index.html`.
+
+With Python installed, open a terminal in this folder and run:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Notes
+
+- Images in a public repository are publicly accessible. Do not upload private or sensitive images.
+- The download button works best with images hosted in this same repository. Some third-party image hosts block downloads.
+- The sample images are simple original SVG placeholders. Replace or remove them whenever you like.
